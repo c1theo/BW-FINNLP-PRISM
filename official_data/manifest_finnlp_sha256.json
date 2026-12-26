@@ -1,0 +1,117 @@
+{
+  "benchmarks": [
+    {
+      "slug": "fpb_allagree",
+      "title": "Financial PhraseBank (100% Agreement, Malo et al. JASIST 2014)",
+      "source": "takala/financial_phrasebank/data/FinancialPhraseBank-v1.0.zip (FinancialPhraseBank-v1.0/Sentences_AllAgree.txt, zip_sha256=0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6)",
+      "file": "fpb_allagree.jsonl",
+      "bytes": 512365,
+      "sha256": "3ecc1ed5ae938c6d5983571429d0971f29de37336a8102fc4620724121dd5376",
+      "n_total": 2259,
+      "n_train": 2259,
+      "n_test": 0,
+      "has_official_split": false,
+      "dropped_duplicate_or_overlap": 5,
+      "label_names": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "class_distribution": {
+        "negative": 303,
+        "neutral": 1386,
+        "positive": 570
+      }
+    },
+    {
+      "slug": "fpb_50agree",
+      "title": "Financial PhraseBank (All Sentences >=50% Agreement, Malo et al. JASIST 2014)",
+      "source": "takala/financial_phrasebank/data/FinancialPhraseBank-v1.0.zip (FinancialPhraseBank-v1.0/Sentences_50Agree.txt, zip_sha256=0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6)",
+      "file": "fpb_50agree.jsonl",
+      "bytes": 1123720,
+      "sha256": "6156b9a0a1d6a785ab075b4ab7a631fe5dfbe77334c09b64fb2797ff20e7441d",
+      "n_total": 4838,
+      "n_train": 4838,
+      "n_test": 0,
+      "has_official_split": false,
+      "dropped_duplicate_or_overlap": 8,
+      "label_names": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "class_distribution": {
+        "negative": 604,
+        "neutral": 2872,
+        "positive": 1362
+      }
+    },
+    {
+      "slug": "fomc_hawk_dove",
+      "title": "FOMC Central Bank Hawkish-Dovish Speech Classification (Shah et al. ACL 2023)",
+      "source": "gtfintechlab/fomc_communication (official train/test split; 0=dovish, 1=hawkish, 2=neutral)",
+      "file": "fomc_hawk_dove.jsonl",
+      "bytes": 731833,
+      "sha256": "907db1285ec7b01b6210401fcea0fad5b131941d56df64a3005a0eeddbf22d84",
+      "n_total": 2418,
+      "n_train": 1941,
+      "n_test": 477,
+      "has_official_split": true,
+      "dropped_duplicate_or_overlap": 18,
+      "label_names": [
+        "dovish",
+        "hawkish",
+        "neutral"
+      ],
+      "class_distribution": {
+        "dovish": 639,
+        "hawkish": 591,
+        "neutral": 1188
+      }
+    },
+    {
+      "slug": "fiqa_2018_sentiment",
+      "title": "FiQA-2018 Financial Sentiment Classification (Maia et al. WWW 2018)",
+      "source": "pauri32/fiqa-2018 (official train+val/test split; remapped to 0=negative, 1=neutral, 2=positive)",
+      "file": "fiqa_2018_sentiment.jsonl",
+      "bytes": 209368,
+      "sha256": "f21ffcd5b135542eae6f12a632ba1f53d466e8939473e3a1f93a5c6dab217575",
+      "n_total": 1111,
+      "n_train": 961,
+      "n_test": 150,
+      "has_official_split": true,
+      "dropped_duplicate_or_overlap": 0,
+      "label_names": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "class_distribution": {
+        "negative": 345,
+        "neutral": 84,
+        "positive": 682
+      }
+    },
+    {
+      "slug": "headline_news_cls",
+      "title": "Headline Financial News Classification (Sinha & Khandait, 9-Task Gold Commodity News)",
+      "source": "FinGPT/fingpt-headline-cls (headline-disjoint 2,000 train headlines / 2,008 locked unseen test headlines, 0 overlap)",
+      "file": "headline_news_cls.jsonl",
+      "bytes": 6781275,
+      "sha256": "2f3d16a20756ad2d5eca4c50346ffdc3d8e3545deaa35cd2d3e036d9d48481af",
+      "n_total": 28056,
+      "n_train": 14000,
+      "n_test": 14056,
+      "has_official_split": true,
+      "dropped_duplicate_or_overlap": 0,
+      "label_names": [
+        "no",
+        "yes"
+      ],
+      "class_distribution": {
+        "no": 20459,
+        "yes": 7597
+      }
+    }
+  ]
+}

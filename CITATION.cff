@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use BW-FINNLP-PRISM or its verification suite, please cite this work."
+title: "BW-FINNLP-PRISM: Multi-Backbone Financial Language Intelligence, Non-Sharpening Temperature-Calibrated Logit Pooling, and Mondrian Conformal Abstention Across Four Official Benchmarks"
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: "2026-12-26"
+url: "https://github.com/c1theo/BW-FINNLP-PRISM"
+repository-code: "https://github.com/c1theo/BW-FINNLP-PRISM"
+license: MIT
+keywords:
+  - financial-nlp
+  - finbert
+  - fomc
+  - financial-phrasebank
+  - fiqa-2018
+  - conformal-prediction
+  - calibration
+  - selective-classification
